@@ -4,7 +4,7 @@ A professional, responsive portfolio showcasing my hands-on work in **ServiceNow
 
 This repository contains the source files and assets for my personal ServiceNow portfolio website.
 
-## Portfolio Highlights
+## My Portfolio Highlights
 
 - **5 end-to-end ServiceNow projects** covering practical business and IT service scenarios.
 - Custom application development using ServiceNow platform capabilities.
